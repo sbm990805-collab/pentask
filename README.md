@@ -4,6 +4,7 @@
   <p><strong>내 일정과 팀의 약속을 한눈에</strong></p>
   <p>
     <a href="https://pentask.duckdns.org/calendar"><strong>펜타스크 열기</strong></a> ·
+    <a href="README.ja.md">日本語版 README</a> ·
     <a href="#로컬-실행">로컬 실행</a> ·
     <a href="#개발-가이드">개발 가이드</a>
   </p>
