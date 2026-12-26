@@ -17,9 +17,7 @@
 
 ## 登録せずに試す
 
-[公開サイト](https://pentask.duckdns.org/calendar)では、韓国語の「게스트로 체험하기」からログインせずに操作できます。スマートフォンでは先に「예시 일정 보기」を押してください。
-
-以下は日本語対応版の開発画面です。公開サイトとは、表示言語やログイン方法が異なる場合があります。
+[公開サイト](https://pentask.duckdns.org/calendar)でログインせずにカレンダーを試せます。画面上部の言語メニューから、日本語・韓国語・英語を選べます。選んだ言語は次回も同じブラウザーで使えます。
 
 [![日本語のログイン画面と予定のプレビュー](docs/screenshots/ja-login.png)](docs/screenshots/ja-login.png)
 
@@ -49,10 +47,11 @@
 
 ## チーム開発での担当箇所
 
-以下は、開発メンバーの `sbm990805-collab` が担当した変更の一部です。各項目に対応するコミットを掲載しています。
+以下は、開発メンバーの `sbm990805-collab` が担当した変更の一部です。各項目から変更内容を確認できます。
 
 | 担当箇所 | 実装・改善内容 |
 | --- | --- |
+| [ログイン・ゲスト体験](https://github.com/strawberrysusu/pentask/pull/135) | 日本語のブラウザーで初回から日本語を表示し、言語を切り替えても入力した予定やチェック状態が残るようにしました。 |
 | [通知一覧](https://github.com/sbm990805-collab/pentask/commit/fed3b2aa042d90c8fee1815f4c83fbd031ff297d) | 未読の通知と既読の通知を分け、ベルのアイコンに未読件数を表示しました。 |
 | [スマートフォン表示](https://github.com/sbm990805-collab/pentask/commit/73fe50dfd39955f7a8a760ddd8cc419d394a6e0c) | カレンダーとタスク一覧で画面上部が見切れる不具合を修正しました。 |
 | [予定の通知](https://github.com/sbm990805-collab/pentask/commit/481c31711ec4ff254e997c29f7240ae04e65b76a) | 重要な予定に星印を付ける機能と、1日分の予定をまとめて通知する時刻を設定する機能を実装しました。 |
@@ -63,10 +62,10 @@
 
 フロントエンドには React・TypeScript・Vite・Tailwind CSS、バックエンドには Spring Boot・Spring Data JPA、データベースには MySQL を使用しています。
 
-Git、JDK 17、Node.js 24、MySQL 8 を用意し、リポジトリを取得します。
+Git、JDK 17、Node.js 24、MySQL 8 を用意します。日本語対応を含む最新版は、[チームのリポジトリ](https://github.com/strawberrysusu/pentask)から取得してください。
 
 ```sh
-git clone https://github.com/sbm990805-collab/pentask.git
+git clone https://github.com/strawberrysusu/pentask.git
 cd pentask
 ```
 
